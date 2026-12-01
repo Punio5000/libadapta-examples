@@ -1,3 +1,10 @@
+Fork notice
+===========
+This repository is forked from https://github.com/xapp-project/libadapta-examples
+
+This branch includes extra examples for the [rebased version of libadapta I made](https://github.com/Punio5000/libadapta)
+
+Original README is below
 # Introduction
 
 This repository provides examples for libAdapta:
